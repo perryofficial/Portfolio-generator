@@ -64,4 +64,13 @@ Axios
 React Router
 JSON Server (mock API)
 
-![alt text](<Screenshot 2025-08-02 135428.png>) ![alt text](<Screenshot 2025-08-02 135241.png>) ![alt text](<Screenshot 2025-08-02 135143.png>) ![alt text](<Screenshot 2025-08-02 134520.png>) ![alt text](<Screenshot 2025-08-02 134452.png>)
+
+![alt text](<Screenshot 2025-08-02 134452-1.png>)
+
+![alt text](<Screenshot 2025-08-02 134520-1.png>)
+
+![alt text](<Screenshot 2025-08-02 135241-1.png>)
+
+![alt text](<Screenshot 2025-08-02 135428-1.png>)
+
+![alt text](<Screenshot 2025-08-02 135143-1.png>)
